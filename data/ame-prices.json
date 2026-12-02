@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "source": "Australian Meat Emporium (meatemporium.com.au)",
   "note": "AUD $/kg, auto-scraped Mon/Wed/Fri. Cheapest listing per cut.",
   "kg_prices": {
@@ -18,6 +18,7 @@
     "beef|rump steak": 12.09,
     "beef|scotch fillet": 34.8,
     "beef|short ribs": 62.98,
+    "beef|skirt": 43.49,
     "beef|steak": 13.5,
     "beef|stir-fry strips": 12.64,
     "beef|topside": 83.56,
@@ -40,7 +41,7 @@
     "lamb|shoulder": 40.78,
     "lamb|shoulder (bone in)": 49.98,
     "pork|cutlet": 13.3,
-    "pork|loin": 10.99,
+    "pork|loin": 9.79,
     "pork|loin steak": 11.99,
     "pork|mince": 8.24,
     "pork|ribs": 17.99,
