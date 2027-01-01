@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "source": "Australian Meat Emporium (meatemporium.com.au)",
   "note": "AUD $/kg, auto-scraped Mon/Wed/Fri. Cheapest listing per cut.",
   "kg_prices": {
@@ -10,7 +10,7 @@
     "beef|gravy beef": 14.29,
     "beef|mince": 15.29,
     "beef|minute steak": 14.99,
-    "beef|osso bucco": 13.29,
+    "beef|osso bucco": 19.99,
     "beef|oyster blade": 13.74,
     "beef|porterhouse steak": 24.8,
     "beef|ribs": 29.24,
